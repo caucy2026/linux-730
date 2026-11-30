@@ -1,0 +1,11 @@
+deb: kemi-octomind_0.76.3-1kemi1_arm64.deb
+bytes: 15672476
+sha256: 90bac9add2a1c3c45a776fe7f10393a92802a3e7978358ad84081a2672a05761
+package_name: com.kemi.octomind
+dpkg: kemi-octomind
+version_name: 0.76.3-1kemi1
+version_code: 76003
+install: /opt/octomind/octomind + /usr/bin/octomind
+arch: arm64 (static-aarch64-EXEC-no-glibc-NEEDED)
+smoke: SKIP_TRANSPORT / billing-blocked; no 101 connect
+CREATE: pending this wave
