@@ -1,0 +1,11 @@
+deb: kemi-codeaf_0.8.4-1kemi1_arm64.deb
+bytes: 20569976
+sha256: 5b07bb6be41bf056544cddfd9bc91891a340f9ddacb7ea4bea70bdc912a10c50
+package_name: com.kemi.codeaf
+dpkg: kemi-codeaf
+version_name: 0.8.4-1kemi1
+version_code: 8004
+install: /opt/codeaf/codeaf + /usr/bin/codeaf
+arch: arm64 (static-aarch64-EXEC-no-glibc-NEEDED)
+smoke: SKIP_TRANSPORT / billing-blocked; no 101 connect
+CREATE: pending this wave
