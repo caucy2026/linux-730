@@ -1,0 +1,11 @@
+deb: kemi-alphacode_1.1.25-1kemi1_arm64.deb
+bytes: 22375184
+sha256: 8a36b845f1f350cfe094accd8e74ed27635016f0358ef41e3d93a7ba263b4987
+package_name: com.kemi.alphacode
+dpkg: kemi-alphacode
+version_name: 1.1.25-1kemi1
+version_code: 10125
+install: /opt/alphacode/alphacode + /usr/bin/alphacode
+arch: arm64 (static-aarch64-EXEC-no-glibc-NEEDED)
+smoke: SKIP_TRANSPORT / billing-blocked; no 101 connect
+CREATE: pending this wave
