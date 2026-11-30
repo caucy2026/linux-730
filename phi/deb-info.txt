@@ -1,0 +1,11 @@
+deb: kemi-phi_0.30.2-1kemi1_arm64.deb
+bytes: 4410388
+sha256: 5e58338ee4e89e74be1374886da72479a3b2e40e0c2bbbf16b89c84b8f1b495e
+package_name: com.kemi.phi
+dpkg: kemi-phi
+version_name: 0.30.2-1kemi1
+version_code: 30002
+install: /opt/phi/phi + /usr/bin/phi
+arch: arm64 (static-aarch64-EXEC-no-glibc-NEEDED)
+smoke: SKIP_TRANSPORT / billing-blocked; no 101 connect
+CREATE: pending this wave
