@@ -1,0 +1,11 @@
+deb: kemi-zero_0.14.0-1kemi1_arm64.deb
+bytes: 44142356
+sha256: b166056431a4be7617c8e22beddc406ef15d14ae55cc84f3defb8b56d79f47d5
+package_name: com.kemi.zero
+dpkg: kemi-zero
+version_name: 0.14.0-1kemi1
+version_code: 14000
+install: /opt/zero (official tree, foreign-arch helpers omitted) + /usr/bin/zero → native binary
+arch: arm64 (main/sandbox/seccomp-static-aarch64; helpers-aarch64-MAX_GLIBC-2.28)
+smoke: SKIP_TRANSPORT / billing-blocked; no 101 connect
+CREATE: pending this wave
