@@ -1,0 +1,11 @@
+deb: kemi-ante_0.4.1-1kemi1_arm64.deb
+bytes: 10440524
+sha256: 0b3ebad0444283a0aff179135c909b5bbb2b3fd756194163c4182458ddcd4a1b
+package_name: com.kemi.ante
+dpkg: kemi-ante
+version_name: 0.4.1-1kemi1
+version_code: 4001
+install: /opt/ante/ante + /usr/bin/ante
+arch: arm64 (static-aarch64-EXEC-no-glibc-NEEDED)
+smoke: SKIP_TRANSPORT / billing-blocked; no 101 connect
+CREATE: pending this wave
